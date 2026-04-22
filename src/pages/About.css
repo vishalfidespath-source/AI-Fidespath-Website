@@ -1,0 +1,54 @@
+.about-page-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start;
+}
+.about-page-content { display: flex; flex-direction: column; gap: 20px; }
+.about-page-stats {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 16px;
+  padding: 20px; background: var(--bg-card);
+  border: 1px solid var(--border); border-radius: var(--r-lg);
+}
+.about-page-stat { display: flex; flex-direction: column; gap: 4px; text-align: center; }
+.about-page-stat-val {
+  font-size: 1.5rem; font-weight: 800;
+  background: linear-gradient(135deg, #63b3ed, #9f7aea);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.about-page-stat-lbl { font-size: 0.72rem; color: var(--text-dim); font-weight: 500; }
+
+.about-page-visual { position: sticky; top: 88px; }
+.about-page-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--r-xl); padding: 28px;
+  display: flex; flex-direction: column; gap: 18px;
+}
+.about-page-card p { font-size: 1rem; color: var(--text-muted); line-height: 1.7; font-style: italic; }
+.about-page-card-footer {
+  display: flex; align-items: center; gap: 12px;
+  padding-top: 14px; border-top: 1px solid var(--border);
+}
+.about-page-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: linear-gradient(135deg, #63b3ed, #9f7aea);
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; font-weight: 700;
+}
+.value-icon { font-size: 1.8rem; margin-bottom: 4px; }
+.team-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--r-lg); padding: 28px;
+  display: flex; flex-direction: column; align-items: center;
+  gap: 10px; text-align: center; transition: all var(--t);
+}
+.team-card:hover { border-color: rgba(99,179,237,0.25); box-shadow: var(--shadow-md); }
+.team-avatar {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: linear-gradient(135deg, #63b3ed, #9f7aea);
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem; font-weight: 800;
+}
+
+@media (max-width:1024px) {
+  .about-page-grid { grid-template-columns: 1fr; gap: 36px; }
+  .about-page-visual { position: static; }
+  .about-page-stats { grid-template-columns: repeat(2,1fr); }
+}
